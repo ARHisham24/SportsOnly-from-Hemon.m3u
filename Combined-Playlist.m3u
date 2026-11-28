@@ -47,6 +47,12 @@ https://live-aburayhan1103.telewebion.ir/ek/faratar/live/playlist.m3u8?isp=NA&ci
 #KODIPROP:inputstream.adaptive.license_key=3ff02fcd80c2e3230c52ae70fe903410:c3a58ec867cc25829e1fbe8938442553
 https://get.perfecttv.net/dash2.mpd?username=vip_3klp0es8&password=wg3piwEs&channel=discoveryasia
 
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="https://i.ibb.co.com/bg6LRhnj/images-1.jpg",BBC EARTH
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=5014941a2c42379880b5edf72304c165:f3fa0fe3cd39a52f4eefd36ff7161e89
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bbcearth.smil/manifest.mpd	
+
 #EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="",Discovery HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5008:6784567890abcfebcd23aa27e4ac2807
@@ -58,6 +64,12 @@ https://wbd.skandha.tv/DSC_HD_India/DSC_HD_India.isml/.mpd
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5010:6784567890abcfebcd23aa27e4ac2809
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
 https://wbd.skandha.tv/APL_HD_World_India/APL_HD_World_India.isml/.mpd
+
+#EXTINF:-1 tvg-id="3451" group-title="News & Others" tvg-logo="https://i.ibb.co.com/4cngfPT/images.jpg", ANIMAL PLANET  
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=ec6f072c7125377a9bc0ae61598095f4:1d5388e0781415ebcec9914f5ad75875
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ap.smil/manifest.mpd	
 
 #EXTINF:-1 tvg-id="" group-title="News & Others" tvg-logo="https://tatalogo.pages.dev/480.png",TLC HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -603,6 +615,24 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
 
 
 ########################## NEWS INTERNASIONAL ##########################
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dntNQ9j/images.png" group-title="NEWS INTERNASIONAL",  BBC NEWS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=c7ba46086dda345a929e29bf155e459c:d374b8f39904bf572689ea347ae86591
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bbcworldnews.smil/manifest.mpd	
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pr56rtcX/images-1.png" group-title="NEWS INTERNASIONAL", CNN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=714cc8ed05a03abb9ac61bd4bbd1d8a0:1acf58ff8d4cd87c2d3c12d22248efb1
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cnn.smil/manifest.mpd	
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DfW0Mdsb/images-2.png" group-title="NEWS INTERNASIONAL",  ABC AUSTRALIA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.license_key=9a09a73ec1dc348584e2f130e27da667:06f8d1a6feaffbdab92adf347e7b469c
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/aplus.smil/manifest.mpd		
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", Times Of India 
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", Wion News
