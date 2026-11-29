@@ -102,10 +102,14 @@ https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.clo
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/JFrTFXqF/images-4.jpg" group-title="Live Cricket", Star Sports Select 1 HD   
 http://103.114.11.37:8081/Star-select-1/index.m3u8?token=scn
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports 1 HD
-https://s3.itcnbd.live/server-12/stream/NzQ.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports 5 HD
-https://s3.itcnbd.live/server-12/stream/MTAx.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sri Lanka A Vs Pakistan A - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sri Lanka A Vs Pakistan A - SONYLIV PPV AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd
 
 #EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png", Tapmad
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
