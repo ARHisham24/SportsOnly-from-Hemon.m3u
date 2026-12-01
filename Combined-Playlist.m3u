@@ -88,7 +88,8 @@ https://wbd.skandha.tv/TLC_HD_India/TLC_HD_India.isml/.mpd
 https://cc-qgrxgp51645lw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qgrxgp51645lw/IQJW/WBD/WildFlix_IN/WildFlix_IN.m3u8
 
 ################################################### Live Cricket ####################################################
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", South Africa Vs Bangladesh - TAPMAD - AQ
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", Cricbuzz Live  
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
