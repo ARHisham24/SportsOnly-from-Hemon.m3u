@@ -300,6 +300,9 @@ https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 
 
 ############################################################################## Live Events ########################################################################
+
+#EXTINF:-1 tvg-logo=" " group-title="Football Live Events", beIN SPORTS 2
+http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events", TNT 1
 https://admin2.formaturamaxi.com.br/tnt.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events", One Soccer
