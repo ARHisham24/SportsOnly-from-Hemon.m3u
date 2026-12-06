@@ -734,6 +734,23 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", Press TV Iran
 https://live.presstv.ir/hls/presstv_5_482/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL", France 24
+https://drk6xq0vhn.gpcdn.net/hls/france24.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",Euro News
+https://drk6xq0vhn.gpcdn.net/hls/euro_news.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",CGTN
+https://drk6xq0vhn.gpcdn.net/hls/cgtn.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",TV5 Monde
+https://drk6xq0vhn.gpcdn.net/hls/tv5_monde.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",TRT World
+https://drk6xq0vhn.gpcdn.net/hls/trt_world.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",Russia Today
+https://drk6xq0vhn.gpcdn.net/hls/russia_today.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",DW TV ASIA
+https://drk6xq0vhn.gpcdn.net/hls/dw_tv_asia.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="NEWS INTERNASIONAL",RTR Planeta
+https://drk6xq0vhn.gpcdn.net/hls/rtr_planeta.m3u8
+
 #EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://is.gd/DtaJNT", France 24 English (720p) 
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
 #EXTINF:-1 group-title="NEWS INTERNASIONAL" tvg-logo="https://is.gd/imZMIp", DW NEWS
