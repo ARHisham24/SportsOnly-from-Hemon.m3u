@@ -103,6 +103,8 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08eln
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
 http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
+https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Live Cricket", PTV Sports HD
 http://103.16.24.4:8083/4.m3u8   
 
