@@ -331,8 +331,8 @@ https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_pl
 http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events", TNT 1
 https://admin2.formaturamaxi.com.br/tnt.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events",ESPN
-https://admin2.formaturamaxi.com.br/dep.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events",CCTV-Storm Football
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Football Live Events", TSN SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
