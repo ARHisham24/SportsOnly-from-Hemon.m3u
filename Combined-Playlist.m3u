@@ -90,7 +90,20 @@ https://wbd.skandha.tv/TLC_HD_India/TLC_HD_India.isml/.mpd
 https://cc-qgrxgp51645lw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qgrxgp51645lw/IQJW/WBD/WildFlix_IN/WildFlix_IN.m3u8
 
 ################################################### Live Cricket ####################################################
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hWo7Ba4.png" group-title="Live Cricket",Sony Sports Ten 1 HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/W96KVqu.png" group-title="Live Cricket", Sony Sports Ten 2 HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/W4S1BYtq/Ten-Cricket.png" group-title="Live Cricket", Sony Sports Ten 5 HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/W4S1BYtq/Ten-Cricket.png" group-title="Live Cricket", Ten Cricket HD
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/W4S1BYtq/Ten-Cricket.png" group-title="Live Cricket",Eurosport HD
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", South Africa Vs Bangladesh - TAPMAD - AQ
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", South Africa Vs Bangladesh 
