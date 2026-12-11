@@ -88,15 +88,12 @@ https://wbd.skandha.tv/TLC_HD_India/TLC_HD_India.isml/.mpd
 https://cc-qgrxgp51645lw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qgrxgp51645lw/IQJW/WBD/WildFlix_IN/WildFlix_IN.m3u8
 
 ################################################### Live Cricket ####################################################
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JWm2chfj/images-1.png" group-title="Live Cricket", SKY SPORTS CRICKET
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygnqBqKsDooUOkjAvQUbUMMw/ts
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", South Africa Vs Bangladesh - TAPMAD - AQ
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png" group-title="Live Cricket", South Africa Vs Bangladesh 
 https://box.bbaria.net:8083/Nagorik_TV/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygq_rYe-CzMj8UCLCH_aTGOE/ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Live Cricket", T Sports HD
@@ -116,17 +113,14 @@ https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.clo
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 5 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 3 HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygjw9vNcybxMWqM4jByMwJfo/ts
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 2 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 2 HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygoE_onerWu6x1LlHNBQ_XvA/ts
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 1 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Live Cricket", Sony Sports Ten 1 HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygmgP2K0W8BoptJBScA7EIms/ts
+
 #EXTINF:-1 group-title="Live Cricket" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png", Tapmad
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
