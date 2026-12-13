@@ -493,6 +493,11 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events",  FUBO SPORTS ALT🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9948014a9945a9c57d97e0b421fb1b16:ee4f6c89be91ea53a1bb00a7593d5fe3
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/was60g8xja/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events",  FUBO SPORTS 🇺🇲
