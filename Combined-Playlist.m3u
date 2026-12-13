@@ -513,6 +513,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1
 #KODIPROP:inputstream.adaptive.license_key=fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Football Live Events", FUBO SPORTS 🇺🇲
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Football Live Events", CBS SPORTS FHD🇨🇦
 #EXTVLCOPT:http-referrer=https://amazon.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
